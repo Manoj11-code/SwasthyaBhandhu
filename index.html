@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <style>
+  #google_translate_element {
+    display: inline-block !important;
+    margin-left: 20px;
+  }
+  .goog-te-banner-frame.skiptranslate,
+  .goog-te-gadget-simple img {
+    display: none !important;
+  }
+  body {
+    top: 0px !important;
+  }
+</style>
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SwasthyaBhandhu</title>
+<div id="google_translate_element"></div>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+<style>
+body 
+{
+  padding: 20px; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+.topbar {
+  display: flex;justify-content:space-between;align-items:center;margin-bottom:20px;
+  background: linear-gradient(90deg, #3182ce 0%, #38b2ac 100%);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  color: blue;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.topbar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=100&h=100&fit=crop&crop=center') center/cover;
+  opacity: 0.1;
+  z-index: 1;
+}
+.topbar > * {
+  position: relative;
+  z-index: 2;
+}
+.tabs button.active {
+  font-weight:bold;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.tabs {margin-bottom:20px;}
+.tabs button {
+  transition: all 0.3s ease;
+  border-radius: 25px !important;
+  margin: 5px;
+}
+.tabs button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+.login-container, .register-container{
+  max-width:450px;margin:auto;padding:30px;
+  border:1px solid #e2e8f0;border-radius:20px;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+  position: relative;
+  overflow: hidden;
+}
+.login-container::before, .register-container::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, transparent, rgba(56,178,172,0.1), transparent);
+  transform: rotate(45deg);
+  animation: shimmer 3s infinite;
+}
+@keyframes shimmer {
+  0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+  100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+}
+.table th {
+  background: linear-gradient(135deg, #2b6cb0, #3182ce);
+  color: #fff;
+  border: none !important;
+  text-align: center;
+  font-weight: 600;
+}
+.table-striped>tbody>tr:nth-of-type(odd)>* {
+  background-color: #f0fff4;
+}
+.table-striped>tbody>tr:nth-of-type(even)>* {
+  background-color: #fef5e7;
+}
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.btn-primary{background:linear-gradient(135deg, #2b6cb0, #3182ce);border:none;border-radius:25px;padding:10px 25px;transition:all 0.3s ease;}
+.btn-success{background:linear-gradient(135deg, #38b2ac, #4fd1c7);border:none;border-radius:25px;padding:10px 25px;}
+.btn-secondary{background:linear-gradient(135deg, #f6ad55, #fbd38d);border:none;border-radius:25px;padding:10px 25px;}
+.btn-light{background:linear-gradient(135deg, #e2e8f0, #f7fafc);border:none;color:#2b6cb0;border-radius:25px;padding:10px 25px;}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.bg-gradient-info {
+  background: linear-gradient(135deg,#4299e1 20%,#38b2ac 80%);
+  color:blue;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(66,153,225,0.3);
+  position: relative;
+  overflow: hidden;
+}
+.bg-gradient-pink {
+  background: linear-gradient(135deg,#f687b3 0%, #ed64a6 100%);
+  color:blue;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(246,135,179,0.3);
+}
+.bg-gradient-green {
+  background: linear-gradient(135deg,#68d391 0%, #38b2ac 100%);
+  color:blue;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(104,211,145,0.3);
+}
+.bg-gradient-orange {
+  background: linear-gradient(135deg,#f6ad55 0%, #fbd38d 100%);
+  color:blue;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(246,173,85,0.3);
+}
+.content-card {
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+.icon-card {
+  text-align: center;
+  padding: 20px;
+  border-radius: 15px;
+  background: blue(255,255,255,0.9);
+  backdrop-filter: blur(5px);
+  margin: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+.icon-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+.profile-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  margin: 10px auto;
+  display: block;
+}
+.medical-icon {
+  font-size: 3rem;
+  margin: 15px 0;
+  color: #3182ce;
+}
+.form-control, .form-select {
+  border-radius: 15px;
+  border: 2px solid #e2e8f0;
+  padding: 12px 20px;
+  transition: all 0.3s ease;
+}
+.form-control:focus, .form-select:focus {
+  border-color: #3182ce;
+  box-shadow: 0 0 20px rgba(49,130,206,0.2);
+  transform: scale(1.02);
+}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div id="app"></div>
+
+<script>
+// ---------------- Users ----------------
+let users = [
+  { username: "doctor123", password: "doctor123", role: "doctor", name: "Dr. Aarav Mehta" },
+  { username: "patient123", password: "patient123", role: "patient", name: "Ishita Verma" },
+  { username: "pharma123", password: "pharma123", role: "pharmacist", name: "Rahul Saxena" },
+  { username: "admin123",  password: "admin123", role: "admin", name: "Ananya Srivastava" }
+];
+
+let activeUser = null;
+const app = document.getElementById("app");
+
+// ---------------- Helper Functions ----------------
+function getRandomId(){ return Math.floor(Math.random()*90000)+10000; }
+function getRandomDate(startYear=2025){ 
+    const start = new Date(`${startYear}-01-01`).getTime(); 
+    const end = new Date(`${startYear}-12-31`).getTime(); 
+    return new Date(start + Math.random() * (end-start)).toISOString().split("T")[0]; 
+}
+function getRandomElement(arr){ return arr[Math.floor(Math.random()*arr.length)]; }
+const usedIds = new Set();
+function getUniqueId(){
+    let id;
+    do { id = getRandomId(); } while(usedIds.has(id));
+    usedIds.add(id);
+    return id;
+}
+
+// Unique feedback/messages for each role
+const feedbackMessages = [
+  "Very impressed with the new appointment system. Doctor was thorough!", "Thank you for clarifying my doubts!", "Online video call was smooth and easy.", "Best prescription experience ever.", "I appreciate the quick response.", "Great help provided when I needed it the most.", "Doctor listened and explained everything.", "Pharmacist advised me perfectly.", "Admin resolved my issue fast.", "Easy-to-use website and portal."
+];
+const pharmacistMessages = [
+  "Order delivered before promised date.", "Medicine availability was excellent.", "Pricing is transparent and fair.", "Pharmacist was polite and knowledgeable.", "Prescription fulfilled with no hassle.", "Refill process very efficient.", "Helped suggest alternatives when stock was low.", "Appreciate the updates on my order.", "Dispensing was careful and informative.", "Pharmacist helped clarify dosage."
+];
+const doctorMessages = [
+  "Consultation addressed all my issues.", "Prescribed exactly what I needed.", "Doctor was empathetic.", "Appointment was scheduled smoothly.", "Loved the user interface.", "Timely medical advice received.", "Doctor proactively followed up.", "Provided valuable health tips.", "Extremely professional and courteous.", "Very efficient and friendly."
+];
+const adminMessages = [
+  "Admin fixed my login issue promptly.", "User management interface is easy.", "System statistics help me track usage.", "Resolved payment confusion quickly.", "Feedback process is transparent.", "Admin verified my documents promptly.", "Portal updates made workflow smoother.", "Communication is quick and effective.", "Support is always helpful.", "Admin ensured privacy and security."
+];
+
+// ---------------- Mock Data ----------------
+const patientNames = ["Ishita Verma","Rohan Kapoor","Mehul Jain","Sneha Sharma","Tara Desai","Krish Naik","Prabhava P","Vedantha Krishna","Rajendra Prasad"];
+const doctorNames = ["Dr. Aarav Mehta","Dr. Nisha Reddy","Dr. Krishna Mohan","Dr. Manjunath","Dr. Yethiraj","Dr. Suresh"];
+const medicines = ["Paracetamol","Ibuprofen","Amoxicillin","Cetirizine","Azithromycin","Naproxen","Diclofenac","Aspirin"];
+const conditions = ["Flu","Diabetes","Hypertension","Asthma","Migraine","Blood Pressure","Heart Attack","Dengue","Corona"];
+const symptoms = ["Fever","Cough","Headache","Nausea","Fatigue","Cold","Stomach Ache"];
+
+// ---------------- Doctor Mock Data ----------------
+const mockData = { doctorData: { patients: [] }, patientData: {}, pharmacistData: {}, adminData: {} };
+
+// Generate patients with unique IDs
+mockData.doctorData.patients = patientNames.map(name=>({ 
+    id: getUniqueId(), 
+    name, 
+    lastVisit: getRandomDate(), 
+    lastCondition: getRandomElement(conditions)
+}));
+
+// Map patient names to IDs
+const patientIdMap = {};
+mockData.doctorData.patients.forEach(p=>patientIdMap[p.name] = p.id);
+
+// Appointments
+mockData.doctorData.appointments = patientNames.map(name=>({ 
+    id: patientIdMap[name], 
+    patient: name, 
+    date: getRandomDate(), 
+    status: getRandomElement(["Confirmed","Pending","Cancelled"]) 
+}));
+
+// Prescriptions
+mockData.doctorData.prescriptions = mockData.doctorData.patients.map(p=>({
+    id: p.id,
+    patient: p.name,
+    med: getRandomElement(medicines),
+    date: getRandomDate()
+}));
+
+// Consultation History
+mockData.doctorData.consultationHistory = mockData.doctorData.patients.map(p=>({
+    id: p.id,
+    patient: p.name,
+    summary: `Consultation for ${getRandomElement(conditions)}. Notes: ${getRandomElement(["Improvement noted","Follow-up needed","Prescribed medication"])}`,
+    date: getRandomDate()
+}));
+
+// Vitals
+mockData.doctorData.vitals = patientNames.map(name=>({ 
+    patient: name, 
+    BP:`${Math.floor(Math.random()*40)+100}/${Math.floor(Math.random()*30)+60}`, 
+    HeartRate: Math.floor(Math.random()*40)+60, 
+    Temperature: (36+Math.random()*2).toFixed(1), 
+    Respiration: Math.floor(Math.random()*10)+16 
+}));
+
+// Symptom Check
+mockData.doctorData.symptomCheck = patientNames.map(name=>({ 
+    patient: name, 
+    symptom: getRandomElement(symptoms), 
+    suggestion: ["Rest, hydration, consult if persists",""] 
+}));
+
+// Messaging: Now unique!
+mockData.doctorData.messaging = patientNames.map((name,i)=>({
+    from: name,
+    message: getRandomElement(doctorMessages),
+    date: getRandomDate()
+}));
+
+// Analytics
+mockData.doctorData.analytics = {
+    labels: ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    consultations: Array.from({length:7},()=>Math.floor(Math.random()*10)+1),
+    earnings: Array.from({length:7},()=>Math.floor(Math.random()*10000)+200)
+};
+
+// ---------------- Patient-specific mock data ----------------
+patientNames.forEach((name, i) => {
+    const id = patientIdMap[name];
+    const numAppointments = Math.floor(Math.random()*5)+2; // 2-6 appointments
+    const numPrescriptions = Math.floor(Math.random()*5)+2;
+    const numConsultations = Math.floor(Math.random()*5)+2;
+    const numMessages = Math.floor(Math.random()*5)+2;
+
+    mockData.patientData[id] = {
+        profile: mockData.doctorData.patients.find(p=>p.id===id),
+        appointments: Array.from({length:numAppointments},()=>({
+            date: getRandomDate(),
+            status: getRandomElement(["Confirmed","Pending","Cancelled"])
+        })),
+        prescriptions: Array.from({length:numPrescriptions},()=>({
+            med: getRandomElement(medicines),
+            date: getRandomDate()
+        })),
+        consultations: Array.from({length:numConsultations},()=>({
+            date: getRandomDate(),
+            summary: `Consultation for ${getRandomElement(conditions)}. Notes: ${getRandomElement(["Improvement noted","Follow-up needed","Prescribed medication"])}`
+        })),
+        messages: Array.from({length:numMessages},()=>({
+            message: getRandomElement(feedbackMessages),
+            date: getRandomDate()
+        })),
+        symptomCheck: [],
+        documents: [],
+        feedback: getRandomElement(feedbackMessages)
+    };
+});
+
+// ---------------- Pharmacist mock data ----------------
+mockData.pharmacistData.inventory = medicines.map(med => ({
+    id: getUniqueId(),
+    name: med,
+    available: Math.floor(Math.random() * 50) + 10,
+    price: Math.floor(Math.random() * 200) + 10
+}));
+
+mockData.pharmacistData.prescriptions = mockData.doctorData.prescriptions.map(p => ({
+    id: p.id,
+    patient: p.patient,
+    med: p.med,
+    date: p.date,
+    fulfilled: getRandomElement(["Yes", "No"])
+}));
+
+mockData.pharmacistData.orders = patientNames.map(name => ({
+    patient: name,
+    med: getRandomElement(medicines),
+    quantity: Math.floor(Math.random()*4)+1,
+    date: getRandomDate(),
+    status: getRandomElement(["Processing", "Completed", "Pending"])
+}));
+
+mockData.pharmacistData.analytics = {
+    labels: ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    medicinesSold: Array.from({length:7},()=>Math.floor(Math.random()*30)+1),
+    revenue: Array.from({length:7},()=>Math.floor(Math.random()*2000)+200)
+};
+
+// Feedback: Now unique!
+mockData.pharmacistData.feedback = Array.from({length:6},(_,i)=>({
+    from: patientNames[i],
+    message: getRandomElement(pharmacistMessages),
+    date: getRandomDate()
+}));
+
+// ---------------- Admin mock data ----------------
+mockData.adminData.users = users.map(u => ({
+    username: u.username,
+    role: u.role,
+    name: u.name
+}));
+
+mockData.adminData.stats = {
+    doctors: doctorNames.length,
+    patients: patientNames.length,
+    pharmacists: 1,
+    totalConsultations: mockData.doctorData.consultationHistory.length
+};
+
+mockData.adminData.activityLog = Array.from({length:10},(_,i)=>({
+    user: getRandomElement(users).username,
+    action: getRandomElement(["Logged In","Scheduled Appointment","Prescribed Medicine","Uploaded Document"]),
+    date: getRandomDate()
+}));
+
+mockData.adminData.feedback = Array.from({length:8},(_,i)=>({
+    from: getRandomElement(patientNames),
+    role: getRandomElement(["patient","doctor","pharmacist"]),
+    message: getRandomElement(adminMessages),
+    date: getRandomDate()
+}));
+
+// ---------------- Login/Register ----------------
+
+
+// Render Login Screen
+    // Render Login Screen
+    function renderLoginScreen() {
+      app.innerHTML = `
+        <div class="login-container">
+          <div class="text-center mb-4">
+            <i class="fas fa-heartbeat" style="font-size: 4rem; color: #e53e3e;"></i>
+            <h2 class="fw-bold" style="color:#2b6cb0;">SwasthyaBhandhu</h2>
+            <p class="text-muted">Your Health, Our Priority</p>
+          </div>
+          <div class="row mb-3 text-center">
+            <div class="col">
+              <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=60&h=60&fit=crop&crop=face" class="rounded-circle me-2" style="width:50px;height:50px;" alt=""/>
+              <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=60&h=60&fit=crop&crop=face" class="rounded-circle me-2" style="width:50px;height:50px;" alt=""/>
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=60&h=60&fit=crop&crop=face" class="rounded-circle me-2" style="width:50px;height:50px;" alt=""/>
+            </div>
+          </div>
+          <input type="text" id="username" placeholder="Username" class="form-control mb-3" />
+          <input type="password" id="password" placeholder="Password" class="form-control mb-3" />
+          <select id="role" class="form-select mb-3">
+            <option value="doctor">👨‍⚕️ Doctor</option>
+            <option value="patient">🏥 Patient</option>
+            <option value="pharmacist">💊 Pharmacist</option>
+            <option value="admin">⚙️ Admin</option>
+          </select>
+          <button id="loginBtn" class="btn btn-primary w-100 mb-3">
+            <i class="fas fa-sign-in-alt me-2"></i>Login
+          </button>
+          <p class="text-secondary text-center">Don't have an account? 
+            <a href="#" id="goRegister" style="color:#38b2ac;">Register</a>
+          </p>
+        </div>
+      `;
+
+      document.getElementById("loginBtn").onclick = handleLogin;
+      document.getElementById("goRegister").onclick = e => {
+        e.preventDefault();
+        renderRegisterScreen();
+      };
+    }
+
+    // Render Register Screen
+    function renderRegisterScreen() {
+      app.innerHTML = `
+        <div class="register-container p-4">
+          <div class="text-center mb-4">
+            <i class="fas fa-user-plus" style="font-size: 3rem; color: #38b2ac;"></i>
+            <h2 class="fw-bold" style="color:#3182ce;">Join Our Community</h2>
+          </div>
+          <input type="text" id="regName" placeholder="Full Name" class="form-control mb-3" />
+          <input type="email" id="regEmail" placeholder="Email" class="form-control mb-3" />
+          <input type="tel" id="regPhone" placeholder="Phone Number" class="form-control mb-3" />
+          <input type="text" id="regUsername" placeholder="Username" class="form-control mb-3" />
+          <input type="password" id="regPassword" placeholder="Password" class="form-control mb-3" />
+          <select id="regRole" class="form-select mb-3">
+            <option value="">Select Role</option>
+            <option value="doctor">👨‍⚕️ Doctor</option>
+            <option value="patient">🏥 Patient</option>
+            <option value="pharmacist">💊 Pharmacist</option>
+            <option value="admin">⚙️ Admin</option>
+          </select>
+          <div id="roleSpecificFields"></div>
+          <button id="registerBtn" class="btn btn-success w-100 mb-3">
+            <i class="fas fa-user-plus me-2"></i>Register
+          </button>
+          <p class="text-primary text-center">Already have an account? 
+            <a href="#" id="goLogin" style="color:#38b2ac;">Login</a>
+          </p>
+        </div>
+      `;
+
+      document.getElementById("regRole").onchange = renderRoleSpecificFields;
+      document.getElementById("registerBtn").onclick = handleRegister;
+      document.getElementById("goLogin").onclick = e => {
+        e.preventDefault();
+        renderLoginScreen();
+      };
+    }
+
+    // Role specific fields in register
+    function renderRoleSpecificFields() {
+      const role = document.getElementById("regRole").value;
+      const container = document.getElementById("roleSpecificFields");
+      let html = "";
+
+      if(role === "doctor"){
+        html = `
+          <input type="text" id="qualifications" placeholder="Qualifications" class="form-control mb-3" />
+          <input type="number" id="experience" placeholder="Years of Experience" class="form-control mb-3" />
+          <input type="text" id="specialization" placeholder="Specialization" class="form-control mb-3" />
+          <select id="appointmentAcceptance" class="form-select mb-3">
+            <option value="">How to accept appointments?</option>
+            <option value="manual">Manual</option>
+            <option value="auto">Automatic</option>
+          </select>
+          
+        `;
+      } else if(role === "patient"){
+        html = `
+          <input type="number" id="age" placeholder="Age" class="form-control mb-3" />
+          <select id="gender" class="form-select mb-3">
+            <option value="">Gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+          <input type="text" id="address" placeholder="Address" class="form-control mb-3" />
+          <input type="text" id="initialVitals" placeholder="Initial Vitals (e.g. height, weight, BP)" class="form-control mb-3" />
+        `;
+      } else if(role === "pharmacist"){
+        html = `
+          <input type="text" id="pharmacyName" placeholder="Pharmacy Name" class="form-control mb-3" />
+          <input type="text" id="location" placeholder="Pharmacy Location" class="form-control mb-3" />
+          <input type="text" id="licenseNumber" placeholder="License Number" class="form-control mb-3" />
+        `;
+      } else if(role === "admin"){
+        html = `
+          <input type="text" id="department" placeholder="Department" class="form-control mb-3" />
+          <input type="text" id="contactInfo" placeholder="Contact Information" class="form-control mb-3" />
+        `;
+      }
+      container.innerHTML = html;
+    }
+
+    // Handle registration
+    function handleRegister() {
+      const name = document.getElementById("regName").value.trim();
+      const email = document.getElementById("regEmail").value.trim();
+      const phone = document.getElementById("regPhone").value.trim();
+      const username = document.getElementById("regUsername").value.trim();
+      const password = document.getElementById("regPassword").value.trim();
+      const role = document.getElementById("regRole").value;
+
+      if(!name || !email || !phone || !username || !password || !role){
+        alert("Please fill in all required fields.");
+        return;
+      }
+
+      if(users.some(u => u.username === username)){
+        alert("Username already exists. Please choose another.");
+        return;
+      }
+
+      let roleData = {};
+      if(role === "doctor"){
+        roleData.qualifications = document.getElementById("qualifications").value.trim();
+        roleData.experience = document.getElementById("experience").value.trim();
+        roleData.specialization = document.getElementById("specialization").value.trim();
+        roleData.appointmentAcceptance = document.getElementById("appointmentAcceptance").value;
+      } else if(role === "patient"){
+        roleData.age = document.getElementById("age").value.trim();
+        roleData.gender = document.getElementById("gender").value;
+        roleData.address = document.getElementById("address").value.trim();
+        roleData.initialVitals = document.getElementById("initialVitals").value.trim();
+      } else if(role === "pharmacist"){
+        roleData.pharmacyName = document.getElementById("pharmacyName").value.trim();
+        roleData.location = document.getElementById("location").value.trim();
+        roleData.licenseNumber = document.getElementById("licenseNumber").value.trim();
+      } else if(role === "admin"){
+        roleData.department = document.getElementById("department").value.trim();
+        roleData.contactInfo = document.getElementById("contactInfo").value.trim();
+      }
+
+      users.push({ username, password, role, name, email, phone, ...roleData });
+      alert("Registration successful! Please login.");
+      renderLoginScreen();
+    }
+
+    // Handle login with redirect to dashboard
+    function handleLogin() {
+      const username = document.getElementById("username").value.trim();
+      const password = document.getElementById("password").value.trim();
+      const role = document.getElementById("role").value;
+
+      if(!username || !password){
+        alert("Please enter username and password.");
+        return;
+      }
+
+      const user = users.find(u => u.username === username && u.password === password && u.role === role);
+      if(user){
+        activeUser = user;
+        renderDashboard();
+      } else {
+        alert("Invalid credentials or role. Please try again.");
+      }
+    }
+
+// ---------------- Dashboard ----------------
+function renderDashboard(){
+  const roleIcons = {
+    doctor: "fa-user-md",
+    patient: "fa-hospital-user", 
+    pharmacist: "fa-pills",
+    admin: "fa-cog"
+  };
+  app.innerHTML=`<div class="topbar">
+    <div class="d-flex align-items-center">
+      <i class="fas ${roleIcons[activeUser.role]} me-3" style="font-size: 2rem;"></i>
+      <div>
+        <h2 class="fw-bold mb-0">Telemedicine Portal</h2>
+        <small class="opacity-75">${activeUser.role.toUpperCase()} - ${activeUser.name}</small>
+      </div>
+    </div>
+    <button id="logoutBtn" class="btn btn-light fw-bold">
+      <i class="fas fa-sign-out-alt me-2"></i>Logout
+    </button>
+  </div>
+  <div class="tabs mb-3 d-flex flex-wrap justify-content-center"></div>
+  <div class="content"></div>`;
+  document.getElementById("logoutBtn").onclick=()=>{activeUser=null; renderLoginScreen();}
+  renderTabs();
+}
+
+// ---------------- Tabs ----------------
+function renderTabs(){
+  const tabsDiv=document.querySelector(".tabs");
+  const tabIcons = {
+    "Profile": "fa-user", "Appointments": "fa-calendar-alt", "Consultation Tools": "fa-stethoscope",
+    "Patient Records": "fa-folder-open", "Consultation History": "fa-history", "Messaging": "fa-comments",
+    "Analytics": "fa-chart-line", "Profile Management": "fa-user-edit", "Symptom Checker": "fa-thermometer-half",
+    "Appointment Scheduling": "fa-calendar-plus", "e-Prescriptions": "fa-prescription-bottle-alt",
+    "Feedback/Reports": "fa-comment-medical", "Document Upload": "fa-file-upload", "Secure Messaging": "fa-lock",
+    "Health Analytics": "fa-heartbeat", "Medicine Inventory": "fa-pills", "Prescriptions": "fa-prescription",
+    "Orders": "fa-shopping-cart", "Feedback": "fa-star", "User Management": "fa-users",
+    "Activity Log": "fa-list-alt", "Statistics": "fa-chart-pie"
+  };
+  
+  let tabs=[];
+  if(activeUser.role==="doctor") tabs=["Profile","Appointments","Consultation Tools","Patient Records","Consultation History","Messaging","Analytics"];
+  else if(activeUser.role==="patient") tabs=["Profile Management","Symptom Checker","Appointment Scheduling","e-Prescriptions","Consultation History","Feedback/Reports","Document Upload","Secure Messaging","Health Analytics"];
+  else if(activeUser.role==="pharmacist") tabs=["Profile","Medicine Inventory","Prescriptions","Orders","Feedback","Analytics"];
+  else if(activeUser.role==="admin") tabs=["Profile","User Management","Activity Log","Statistics","Feedback"];
+  
+  tabsDiv.innerHTML="";
+  tabs.forEach((tab,i)=>{
+    const btn=document.createElement("button");
+    btn.innerHTML = `<i class="fas ${tabIcons[tab] || 'fa-circle'} me-2"></i>${tab}`;
+    btn.className=i===0?"active btn btn-primary me-2 mb-2":"btn btn-outline-secondary me-2 mb-2";
+    btn.onclick=()=>{
+      document.querySelectorAll(".tabs button").forEach(b=>{
+        b.classList.remove("active","btn-primary"); 
+        b.classList.add("btn-outline-secondary");
+      }); 
+      btn.classList.remove("btn-outline-secondary");
+      btn.classList.add("active","btn-primary"); 
+      renderContent(tab);
+    }
+    tabsDiv.appendChild(btn);
+  });
+  renderContent(tabs[0]);
+}
+
+// ---------------- Content ----------------
+function renderContent(tab){
+  const content=document.querySelector(".content");
+  content.innerHTML="<div class='text-center'><i class='fas fa-spinner fa-spin fa-2x text-primary'></i><br>Loading...</div>";
+
+  if(activeUser.role==="doctor"){
+    // ---------- Doctor Tabs ----------
+    if(tab==="Profile"){
+      content.innerHTML=`<div class="content-card bg-gradient-orange">
+        <div class="text-center">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=150&h=150&fit=crop&crop=face" class="profile-image">
+          <h4 class="fw-bold">${activeUser.name}</h4>
+        </div>
+        <div class="row mt-4">
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-graduation-cap fa-2x text-primary mb-2"></i>
+              <h6>Qualifications</h6>
+              <p>MBBS, MD</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-briefcase-medical fa-2x text-success mb-2"></i>
+              <h6>Specialization</h6>
+              <p>General Physician</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-clock fa-2x text-info mb-2"></i>
+              <h6>Experience</h6>
+              <p>8 years</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-hospital fa-2x text-warning mb-2"></i>
+              <h6>Hospital</h6>
+              <p>City General Hospital</p>
+            </div>
+          </div>
+        </div>
+      </div>`;
+    }
+    else if(tab==="Appointments"){
+      let html='<div class="content-card bg-gradient-info"><div class="d-flex align-items-center mb-3"><i class="fas fa-calendar-alt fa-2x me-3"></i><h5 class="mb-0">Appointment Schedule</h5></div><div class="table-responsive"><table class="table table-striped"><tr><th><i class="fas fa-id-card me-2"></i>ID</th><th><i class="fas fa-user me-2"></i>Patient</th><th><i class="fas fa-calendar me-2"></i>Date</th><th><i class="fas fa-info-circle me-2"></i>Status</th></tr>';
+      mockData.doctorData.appointments.forEach(a=>{
+        const statusIcon = a.status === 'Confirmed' ? '✅' : a.status === 'Pending' ? '⏳' : '❌';
+        html+=`<tr><td>${a.id}</td><td><i class="fas fa-user-injured me-2"></i>${a.patient}</td><td>${a.date}</td><td>${statusIcon} ${a.status}</td></tr>`;
+      });
+      html+="</table></div></div>"; content.innerHTML=html;
+    }
+    else if(tab==="Consultation Tools"){
+      content.innerHTML=`
+        <div class="content-card bg-gradient-green mb-3">
+          <div class="d-flex align-items-center mb-3">
+            <i class="fas fa-video fa-2x me-3"></i>
+            <h5 class="mb-0">Video Consultation</h5>
+          </div>
+          <div class="text-center">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=300&h=200&fit=crop" class="img-fluid rounded mb-3" style="max-height: 200px;">
+            <button class="btn btn-primary btn-lg" id="startCallBtn">
+              <i class="fas fa-video me-2"></i>Start Video Call
+            </button>
+          </div>
+        </div>
+        <div class="content-card bg-gradient-info mb-3">
+          <div class="d-flex align-items-center mb-3">
+            <i class="fas fa-users me-3"></i>
+            <h6>Select Patient:</h6>
+          </div>
+          <select id="patientSelect" class="form-select mb-2">
+            ${mockData.doctorData.patients.map(p=>`<option value="${p.id}">👤 ${p.name}</option>`).join('')}
+          </select>
+        </div>
+        <div class="content-card mb-3">
+          <div class="d-flex align-items-center mb-3">
+            <i class="fas fa-notes-medical me-3 text-primary"></i>
+            <h6>Clinical Notes:</h6>
+          </div>
+          <textarea id="doctorNotes" class="form-control" rows="4" placeholder="Enter consultation notes..."></textarea>
+        </div>
+        <div class="content-card bg-gradient-pink mb-3">
+          <div class="d-flex align-items-center mb-3">
+            <i class="fas fa-prescription-bottle-alt me-3"></i>
+            <h6>Create Prescription:</h6>
+          </div>
+          <div class="row">
+            <div class="col-md-8">
+              <input type="text" id="prescMed" class="form-control mb-2" placeholder="💊 Enter medicine name">
+            </div>
+            <div class="col-md-4">
+              <button class="btn btn-success w-100" id="savePresc">
+                <i class="fas fa-save me-2"></i>Save
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="content-card mb-3">
+          <div class="d-flex align-items-center mb-3">
+            <i class="fas fa-file-upload me-3 text-info"></i>
+            <h6>Upload Medical Reports:</h6>
+          </div>
+          <div class="text-center p-4" style="border: 2px dashed #cbd5e0; border-radius: 10px;">
+            <i class="fas fa-cloud-upload-alt fa-3x text-muted mb-3"></i>
+            <input type="file" id="uploadReport" class="form-control">
+          </div>
+        </div>
+        <div id="toolsFeedback" class="alert alert-success" style="display:none;"></div>
+
+        <!-- Enhanced Video Call Modal -->
+        <div class="modal fade" id="videoCallModal" tabindex="-1" aria-labelledby="videoCallModalLabel" aria-hidden="true">
+          <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+              <div class="modal-header bg-gradient-info">
+                <h5 class="modal-title" id="videoCallModalLabel">
+                  <i class="fas fa-video me-2"></i>Video Call - Telemedicine
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body text-center p-4">
+                <p class="mb-3 fw-bold">🔗 Connecting with patient...</p>
+                <div class="row">
+                  <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=200&h=150&fit=crop&crop=face" class="img-fluid rounded mb-2">
+                    <p><strong>Dr. ${activeUser.name}</strong></p>
+                  </div>
+                  <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=200&h=150&fit=crop&crop=face" class="img-fluid rounded mb-2">
+                    <p><strong>Patient</strong></p>
+                  </div>
+                </div>
+                <div class="bg-success text-white p-3 rounded">
+                  <i class="fas fa-circle text-light me-2"></i>Call Active - Duration: <span id="callTimer">00:00</span>
+                </div>
+              </div>
+              <div class="modal-footer justify-content-center">
+                <button type="button" class="btn btn-danger btn-lg" data-bs-dismiss="modal">
+                  <i class="fas fa-phone-slash me-2"></i>End Call
+                </button>
+                <button type="button" class="btn btn-secondary">
+                  <i class="fas fa-microphone-slash me-2"></i>Mute
+                </button>
+                <button type="button" class="btn btn-secondary">
+                  <i class="fas fa-video-slash me-2"></i>Video Off
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+      document.getElementById("savePresc").onclick=()=>{
+        const patientId=parseInt(document.getElementById("patientSelect").value);
+        const patientObj=mockData.doctorData.patients.find(p=>p.id===patientId);
+        const med=document.getElementById("prescMed").value.trim();
+        if(med){
+          mockData.doctorData.prescriptions.push({id:patientObj.id,patient:patientObj.name,med,date:new Date().toISOString().split("T")[0]});
+          const feedback = document.getElementById("toolsFeedback");
+          feedback.innerHTML=`<i class="fas fa-check-circle me-2"></i>Prescription for ${patientObj.name} saved successfully!`;
+          feedback.style.display = 'block';
+          document.getElementById("prescMed").value="";
+          setTimeout(()=>feedback.style.display='none', 3000);
+        } else alert("Please enter medicine name");
+      };
+
+      document.getElementById("startCallBtn").onclick = function() {
+        var modal = new bootstrap.Modal(document.getElementById('videoCallModal'), {});
+        modal.show();
+        // Start call timer
+        let seconds = 0;
+        const timer = setInterval(() => {
+          seconds++;
+          const mins = Math.floor(seconds/60);
+          const secs = seconds % 60;
+          const timerEl = document.getElementById('callTimer');
+          if(timerEl) {
+            timerEl.textContent = `${mins.toString().padStart(2,'0')}:${secs.toString().padStart(2,'0')}`;
+          } else {
+            clearInterval(timer);
+          }
+        }, 1000);
+      };
+    }
+    else if(tab==="Patient Records"){
+      content.innerHTML=`
+        <div class="content-card bg-gradient-orange mb-3">
+          <div class="d-flex align-items-center mb-3">
+            <i class="fas fa-folder-open fa-2x me-3"></i>
+            <h5>Patient Medical Records</h5>
+          </div>
+          <select id="patientRecordSelect" class="form-select mb-3">
+            ${mockData.doctorData.patients.map(p=>`<option value="${p.id}">👤 ${p.name}</option>`).join('')}
+          </select>
+        </div>
+        <div id="patientDetails"></div>
+      `;
+      const select=document.getElementById("patientRecordSelect");
+      function showDetails(){
+        const patientId=parseInt(select.value);
+        const patient=mockData.doctorData.patients.find(p=>p.id===patientId);
+        const lastPresc=mockData.doctorData.prescriptions.filter(pr=>pr.id===patientId).map(pr=>`${pr.med} (${pr.date})`).join(", ");
+        const lastConsult=mockData.doctorData.consultationHistory.find(ch=>ch.id===patientId);
+        document.getElementById("patientDetails").innerHTML=`
+          <div class="content-card">
+            <div class="row">
+              <div class="col-md-4 text-center">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=150&h=150&fit=crop&crop=face" class="profile-image">
+                <h5 class="mt-3">${patient.name}</h5>
+              </div>
+              <div class="col-md-8">
+                <div class="table-responsive">
+                  <table class="table table-striped">
+                    <tr><th><i class="fas fa-id-badge me-2"></i>Patient ID</th><td>${patient.id}</td></tr>
+                    <tr><th><i class="fas fa-calendar me-2"></i>Last Visit</th><td>${patient.lastVisit}</td></tr>
+                    <tr><th><i class="fas fa-heartbeat me-2"></i>Last Condition</th><td>${patient.lastCondition}</td></tr>
+                    <tr><th><i class="fas fa-pills me-2"></i>Previous Prescriptions</th><td>${lastPresc || "None"}</td></tr>
+                    <tr><th><i class="fas fa-notes-medical me-2"></i>Last Consultation</th><td>${lastConsult.summary}</td></tr>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+      select.onchange=showDetails;
+      showDetails();
+    }
+    else if(tab==="Consultation History"){
+      let html = '<div class="content-card bg-gradient-info"><div class="d-flex align-items-center mb-3"><i class="fas fa-history fa-2x me-3"></i><h5 class="mb-0">Consultation History</h5></div><div class="table-responsive"><table class="table table-striped"><tr><th><i class="fas fa-id-card me-2"></i>ID</th><th><i class="fas fa-user me-2"></i>Patient</th><th><i class="fas fa-file-medical me-2"></i>Summary</th><th><i class="fas fa-calendar me-2"></i>Date</th></tr>';
+      mockData.doctorData.consultationHistory.forEach(c=>{
+        html+=`<tr><td>${c.id}</td><td><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=30&h=30&fit=crop&crop=face" class="rounded-circle me-2" style="width:30px;height:30px;">${c.patient}</td><td>${c.summary}</td><td>${c.date}</td></tr>`;
+      });
+      html += '</table></div></div>'; content.innerHTML = html;
+    }
+    else if(tab==="Messaging"){
+      let html = '<div class="content-card bg-gradient-pink"><div class="d-flex align-items-center mb-3"><i class="fas fa-comments fa-2x me-3"></i><h5 class="mb-0">Patient Messages</h5></div>';
+      mockData.doctorData.messaging.forEach(m=>{
+        html+=`<div class="d-flex mb-3 p-3 bg-white rounded shadow-sm">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=50&h=50&fit=crop&crop=face" class="rounded-circle me-3" style="width:50px;height:50px;">
+          <div class="flex-grow-1">
+            <div class="d-flex justify-content-between">
+              <strong>${m.from}</strong>
+              <small class="text-muted">${m.date}</small>
+            </div>
+            <p class="mb-0 mt-2">${m.message}</p>
+          </div>
+        </div>`;
+      });
+      html += '</div>'; content.innerHTML = html;
+    }
+    else if(tab==="Analytics"){
+      renderDoctorAnalytics(content);
+    }
+    
+  } else if(activeUser.role==="patient") {
+    // ---------- Patient Tabs ----------
+    const patientId = patientIdMap[activeUser.name];
+    const pdata = mockData.patientData[patientId];
+
+    if(tab==="Profile Management"){
+      const p = pdata.profile;
+      content.innerHTML=`<div class="content-card bg-gradient-green">
+        <div class="text-center">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=150&h=150&fit=crop&crop=face" class="profile-image">
+          <h4 class="fw-bold">${p.name}</h4>
+        </div>
+        <div class="row mt-4">
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-calendar-check fa-2x text-primary mb-2"></i>
+              <h6>Last Visit</h6>
+              <p>${p.lastVisit}</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-disease fa-2x text-danger mb-2"></i>
+              <h6>Known Conditions</h6>
+              <p>${p.lastCondition}</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-allergies fa-2x text-warning mb-2"></i>
+              <h6>Allergies</h6>
+              <p>${getRandomElement(["None","Penicillin","Pollen","Dust"])}</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-shield-alt fa-2x text-success mb-2"></i>
+              <h6>Insurance</h6>
+              <p>${getRandomElement(["Active","Inactive"])}</p>
+            </div>
+          </div>
+        </div>
+      </div>`;
+    }
+    else if(tab==="Symptom Checker"){
+      content.innerHTML=`
+        <div class="content-card bg-gradient-info mb-3">
+          <div class="text-center mb-4">
+            <i class="fas fa-thermometer-half fa-3x text-white mb-3"></i>
+            <h5>AI Symptom Checker</h5>
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=300&h=200&fit=crop" class="img-fluid rounded">
+          </div>
+          <div class="bg-white p-3 rounded">
+            <textarea id="symptomInput" class="form-control mb-3" placeholder="🩺 Describe your symptoms in detail..." rows="4"></textarea>
+            <button class="btn btn-primary btn-lg w-100" id="checkSymptom">
+              <i class="fas fa-search me-2"></i>Analyze Symptoms
+            </button>
+          </div>
+        </div>
+        <div class="content-card">
+          <h6><i class="fas fa-history me-2"></i>Symptom History</h6>
+          <div id="symptomHistory"></div>
+        </div>
+      `;
+      const historyDiv = document.getElementById("symptomHistory");
+      function renderSymptomHistory() {
+          if(pdata.symptomCheck.length===0){ 
+            historyDiv.innerHTML="<div class='text-center text-muted'><i class='fas fa-clipboard-list fa-2x mb-3'></i><p>No symptoms checked yet.</p></div>"; 
+            return;
+          }
+          historyDiv.innerHTML = pdata.symptomCheck.map(s=>
+            `<div class="d-flex mb-3 p-3 bg-light rounded">
+              <i class="fas fa-thermometer text-danger fa-2x me-3"></i>
+              <div>
+                <strong>${s.date}</strong><br>
+                <strong>Symptoms:</strong> ${s.symptom}<br>
+                <strong>Suggestion:</strong> ${s.suggestion}
+              </div>
+            </div>`
+          ).join("");
+      }
+      renderSymptomHistory();
+      document.getElementById("checkSymptom").onclick=()=>{
+        const s = document.getElementById("symptomInput").value.trim();
+        if(!s){alert("Please describe your symptoms"); return;}
+        const suggestion = "Rest, stay hydrated, and consult a doctor if symptoms persist or worsen";
+        pdata.symptomCheck.push({symptom:s, suggestion, date:new Date().toISOString().split("T")[0]});
+        document.getElementById("symptomInput").value="";
+        renderSymptomHistory();
+      };
+    }
+    else if(tab==="Appointment Scheduling"){
+      let html='<div class="content-card bg-gradient-orange"><div class="d-flex align-items-center mb-3"><i class="fas fa-calendar-plus fa-2x me-3"></i><h5 class="mb-0">My Appointments</h5></div><div class="table-responsive"><table class="table table-striped"><tr><th><i class="fas fa-calendar me-2"></i>Date</th><th><i class="fas fa-info-circle me-2"></i>Status</th><th><i class="fas fa-user-md me-2"></i>Doctor</th></tr>';
+      pdata.appointments.forEach(a=>{
+        const statusIcon = a.status === 'Confirmed' ? '✅' : a.status === 'Pending' ? '⏳' : '❌';
+        const doctorName = getRandomElement(doctorNames);
+        html+=`<tr><td>${a.date}</td><td>${statusIcon} ${a.status}</td><td><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=30&h=30&fit=crop&crop=face" class="rounded-circle me-2" style="width:30px;height:30px;">${doctorName}</td></tr>`;
+      });
+      html+='</table></div></div>'; content.innerHTML=html;
+    }
+    else if(tab==="e-Prescriptions"){
+      let html='<div class="content-card bg-gradient-green"><div class="d-flex align-items-center mb-3"><i class="fas fa-prescription-bottle-alt fa-2x me-3"></i><h5 class="mb-0">My Prescriptions</h5></div><div class="table-responsive"><table class="table table-striped"><tr><th><i class="fas fa-pills me-2"></i>Medicine</th><th><i class="fas fa-calendar me-2"></i>Date</th><th><i class="fas fa-user-md me-2"></i>Prescribed By</th></tr>';
+      pdata.prescriptions.forEach(p=>{
+        const doctorName = getRandomElement(doctorNames);
+        html+=`<tr><td><img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=30&h=30&fit=crop" class="me-2" style="width:30px;height:30px;">${p.med}</td><td>${p.date}</td><td>${doctorName}</td></tr>`;
+      });
+      html+='</table></div></div>'; content.innerHTML=html;
+    }
+    else if(tab==="Consultation History"){
+      let html='<div class="content-card bg-gradient-info"><div class="d-flex align-items-center mb-3"><i class="fas fa-history fa-2x me-3"></i><h5 class="mb-0">Consultation History</h5></div>';
+      pdata.consultations.forEach(c=>{
+        html+=`<div class="d-flex mb-3 p-3 bg-white rounded shadow-sm">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=50&h=50&fit=crop&crop=face" class="rounded-circle me-3" style="width:50px;height:50px;">
+          <div class="flex-grow-1">
+            <div class="d-flex justify-content-between">
+              <strong>Dr. ${getRandomElement(doctorNames).split(' ')[1]}</strong>
+              <small class="text-muted">${c.date}</small>
+            </div>
+            <p class="mb-0 mt-2">${c.summary}</p>
+          </div>
+        </div>`;
+      });
+      html+='</div>'; content.innerHTML=html;
+    }
+    else if(tab==="Feedback/Reports"){
+      content.innerHTML=`<div class="content-card bg-gradient-pink">
+        <div class="text-center mb-4">
+          <i class="fas fa-comment-medical fa-3x mb-3"></i>
+          <h5>Share Your Experience</h5>
+          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=300&h=200&fit=crop" class="img-fluid rounded mb-3">
+        </div>
+        <div class="bg-white p-4 rounded">
+          <textarea class="form-control mb-3" placeholder="💬 Tell us about your experience..." rows="4"></textarea>
+          <div class="text-center">
+            <div class="mb-3">
+              <span class="me-2">Rate your experience:</span>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+            </div>
+            <button class="btn btn-success btn-lg" onclick="alert('✅ Thank you for your feedback!')">
+              <i class="fas fa-paper-plane me-2"></i>Submit Feedback
+            </button>
+          </div>
+        </div>
+      </div>`;
+    }
+    else if(tab==="Document Upload"){
+      content.innerHTML=`<div class="content-card bg-gradient-green">
+        <div class="text-center mb-4">
+          <i class="fas fa-file-upload fa-3x mb-3"></i>
+          <h5>Upload Medical Documents</h5>
+          <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=300&h=200&fit=crop" class="img-fluid rounded mb-3">
+        </div>
+        <div class="bg-white p-4 rounded">
+          <div class="text-center p-4" style="border: 3px dashed #38b2ac; border-radius: 15px;">
+            <i class="fas fa-cloud-upload-alt fa-4x text-muted mb-3"></i>
+            <p class="mb-3">Drag and drop files here or click to browse</p>
+            <input type="file" class="form-control mb-3" multiple>
+            <button class="btn btn-primary btn-lg" onclick="alert('📄 Documents uploaded successfully!')">
+              <i class="fas fa-upload me-2"></i>Upload Documents
+            </button>
+          </div>
+        </div>
+      </div>`;
+    }
+    else if(tab==="Secure Messaging"){
+      let html='<div class="content-card bg-gradient-info"><div class="d-flex align-items-center mb-3"><i class="fas fa-lock fa-2x me-3"></i><h5 class="mb-0">Secure Messages</h5></div>';
+      pdata.messages.forEach(m=>{
+        html+=`<div class="d-flex mb-3 p-3 bg-white rounded shadow-sm">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=50&h=50&fit=crop&crop=face" class="rounded-circle me-3" style="width:50px;height:50px;">
+          <div class="flex-grow-1">
+            <div class="d-flex justify-content-between">
+              <strong>Medical Team</strong>
+              <small class="text-muted">${m.date}</small>
+            </div>
+            <p class="mb-0 mt-2">${m.message}</p>
+            <small class="text-muted"><i class="fas fa-lock me-1"></i>End-to-end encrypted</small>
+          </div>
+        </div>`;
+      });
+      html+='</div>'; content.innerHTML=html;
+    }
+    else if(tab==="Health Analytics"){
+      renderPatientHealthAnalytics(content);
+    }
+    
+  } else if(activeUser.role==="pharmacist"){
+    // ---------- Pharmacist Tabs ----------
+    if(tab==="Profile"){
+      content.innerHTML = `<div class="content-card bg-gradient-orange">
+        <div class="text-center">
+          <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=150&h=150&fit=crop&crop=face" class="profile-image">
+          <h4 class="fw-bold">${activeUser.name}</h4>
+        </div>
+        <div class="row mt-4">
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-store fa-2x text-primary mb-2"></i>
+              <h6>Pharmacy</h6>
+              <p>HealthFirst Meds</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-clock fa-2x text-success mb-2"></i>
+              <h6>Experience</h6>
+              <p>6 years</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-certificate fa-2x text-info mb-2"></i>
+              <h6>License</h6>
+              <p>Licensed Pharmacist</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-map-marker-alt fa-2x text-warning mb-2"></i>
+              <h6>Location</h6>
+              <p>Downtown Branch</p>
+            </div>
+          </div>
+        </div>
+      </div>`;
+    }
+    else if(tab==="Medicine Inventory"){
+      let html = '<div class="content-card bg-gradient-green"><div class="d-flex align-items-center mb-3"><i class="fas fa-pills fa-2x me-3"></i><h5 class="mb-0">Medicine Inventory</h5></div><div class="table-responsive"><table class="table table-striped"><tr><th><i class="fas fa-barcode me-2"></i>ID</th><th><i class="fas fa-pills me-2"></i>Medicine</th><th><i class="fas fa-boxes me-2"></i>Stock</th><th><i class="fas fa-rupee-sign me-2"></i>Price</th><th>Image</th></tr>';
+      mockData.pharmacistData.inventory.forEach(inv=>{
+        html += `<tr><td>${inv.id}</td><td>${inv.name}</td><td>${inv.available} units</td><td>₹${inv.price}</td><td><img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=40&h=40&fit=crop" style="width:40px;height:40px;" class="rounded"></td></tr>`;
+      });
+      html += '</table></div></div>'; content.innerHTML = html;
+    }
+    else if(tab==="Prescriptions"){
+      let html = '<div class="content-card bg-gradient-info"><div class="d-flex align-items-center mb-3"><i class="fas fa-prescription fa-2x me-3"></i><h5 class="mb-0">Prescriptions to Fulfill</h5></div><div class="table-responsive"><table class="table table-striped"><tr><th><i class="fas fa-user me-2"></i>Patient</th><th><i class="fas fa-pills me-2"></i>Medicine</th><th><i class="fas fa-calendar me-2"></i>Date</th><th><i class="fas fa-check-circle me-2"></i>Status</th></tr>';
+      mockData.pharmacistData.prescriptions.forEach(p=>{
+        const statusIcon = p.fulfilled === 'Yes' ? '✅' : '⏳';
+        html += `<tr><td><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=30&h=30&fit=crop&crop=face" class="rounded-circle me-2" style="width:30px;height:30px;">${p.patient}</td><td>${p.med}</td><td>${p.date}</td><td>${statusIcon} ${p.fulfilled}</td></tr>`;
+      });
+      html += '</table></div></div>'; content.innerHTML = html;
+    }
+    else if(tab==="Orders"){
+      let html = '<div class="content-card bg-gradient-orange"><div class="d-flex align-items-center mb-3"><i class="fas fa-shopping-cart fa-2x me-3"></i><h5 class="mb-0">Customer Orders</h5></div><div class="table-responsive"><table class="table table-striped"><tr><th><i class="fas fa-user me-2"></i>Patient</th><th><i class="fas fa-pills me-2"></i>Medicine</th><th><i class="fas fa-sort-numeric-up me-2"></i>Qty</th><th><i class="fas fa-calendar me-2"></i>Date</th><th><i class="fas fa-info me-2"></i>Status</th></tr>';
+      mockData.pharmacistData.orders.forEach(o=>{
+        const statusIcon = o.status === 'Completed' ? '✅' : o.status === 'Processing' ? '🔄' : '⏳';
+        html += `<tr><td><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=30&h=30&fit=crop&crop=face" class="rounded-circle me-2" style="width:30px;height:30px;">${o.patient}</td><td><img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=25&h=25&fit=crop" class="me-2" style="width:25px;height:25px;">${o.med}</td><td>${o.quantity}</td><td>${o.date}</td><td>${statusIcon} ${o.status}</td></tr>`;
+      });
+      html += '</table></div></div>'; content.innerHTML = html;
+    }
+    else if(tab==="Feedback"){
+      let html = '<div class="content-card bg-gradient-pink"><div class="d-flex align-items-center mb-3"><i class="fas fa-star fa-2x me-3"></i><h5 class="mb-0">Customer Feedback</h5></div>';
+      mockData.pharmacistData.feedback.forEach(f=>{
+        html += `<div class="d-flex mb-3 p-3 bg-white rounded shadow-sm">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=50&h=50&fit=crop&crop=face" class="rounded-circle me-3" style="width:50px;height:50px;">
+          <div class="flex-grow-1">
+            <div class="d-flex justify-content-between align-items-center">
+              <strong>${f.from}</strong>
+              <div>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+              </div>
+            </div>
+            <p class="mb-0 mt-2">${f.message}</p>
+            <small class="text-muted">${f.date}</small>
+          </div>
+        </div>`;
+      });
+      html += '</div>'; content.innerHTML = html;
+    }
+    else if(tab==="Analytics"){
+      renderPharmacistAnalytics(content);
+    }
+    
+  } else if(activeUser.role==="admin"){
+    // ---------- Admin Tabs ----------
+    if(tab==="Profile"){
+      content.innerHTML = `<div class="content-card bg-gradient-orange">
+        <div class="text-center">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" class="profile-image">
+          <h4 class="fw-bold">${activeUser.name}</h4>
+        </div>
+        <div class="row mt-4">
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-envelope fa-2x text-primary mb-2"></i>
+              <h6>Email</h6>
+              <p>admin@telemedportal.com</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-shield-alt fa-2x text-success mb-2"></i>
+              <h6>Access Level</h6>
+              <p>Full System Access</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-cogs fa-2x text-info mb-2"></i>
+              <h6>Privileges</h6>
+              <p>System Configuration</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="icon-card">
+              <i class="fas fa-building fa-2x text-warning mb-2"></i>
+              <h6>Department</h6>
+              <p>IT Administration</p>
+            </div>
+          </div>
+        </div>
+      </div>`;
+    }
+    else if(tab==="User Management"){
+      let html = '<div class="content-card bg-gradient-green"><div class="d-flex align-items-center mb-3"><i class="fas fa-users fa-2x me-3"></i><h5 class="mb-0">System Users</h5></div><div class="table-responsive"><table class="table table-striped"><tr><th><i class="fas fa-user me-2"></i>Username</th><th><i class="fas fa-id-card me-2"></i>Name</th><th><i class="fas fa-user-tag me-2"></i>Role</th><th>Avatar</th><th>Actions</th></tr>';
+      mockData.adminData.users.forEach(u=>{
+        const roleIcons = {doctor: "👨‍⚕️", patient: "👤", pharmacist: "💊", admin: "⚙️"};
+        const avatars = {
+          doctor: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=40&h=40&fit=crop&crop=face",
+          patient: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=40&h=40&fit=crop&crop=face",
+          pharmacist: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=40&h=40&fit=crop&crop=face",
+          admin: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face"
+        };
+        html += `<tr><td>${u.username}</td><td>${u.name}</td><td>${roleIcons[u.role]} ${u.role}</td><td><img src="${avatars[u.role]}" class="rounded-circle" style="width:40px;height:40px;"></td><td><button class="btn btn-sm btn-outline-primary"><i class="fas fa-edit"></i></button> <button class="btn btn-sm btn-outline-danger"><i class="fas fa-trash"></i></button></td></tr>`;
+      });
+      html += '</table></div></div>'; content.innerHTML = html;
+    }
+    else if(tab==="Activity Log"){
+      let html = '<div class="content-card bg-gradient-info"><div class="d-flex align-items-center mb-3"><i class="fas fa-list-alt fa-2x me-3"></i><h5 class="mb-0">System Activity Log</h5></div>';
+      mockData.adminData.activityLog.forEach(act=>{
+        const actionIcons = {
+          "Logged In": "fas fa-sign-in-alt text-success",
+          "Scheduled Appointment": "fas fa-calendar-plus text-info",
+          "Prescribed Medicine": "fas fa-prescription text-primary",
+          "Uploaded Document": "fas fa-file-upload text-warning"
+        };
+        html += `<div class="d-flex mb-3 p-3 bg-white rounded shadow-sm">
+          <i class="${actionIcons[act.action]} fa-2x me-3 mt-1"></i>
+          <div class="flex-grow-1">
+            <div class="d-flex justify-content-between">
+              <strong>${act.user}</strong>
+              <small class="text-muted">${act.date}</small>
+            </div>
+            <p class="mb-0 mt-1">${act.action}</p>
+          </div>
+        </div>`;
+      });
+      html += '</div>'; content.innerHTML = html;
+    }
+    else if(tab==="Statistics"){
+      const stats = mockData.adminData.stats;
+      content.innerHTML = `<div class="content-card bg-gradient-orange">
+        <div class="text-center mb-4">
+          <i class="fas fa-chart-pie fa-3x mb-3"></i>
+          <h5>System Statistics Dashboard</h5>
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop" class="img-fluid rounded mb-3">
+        </div>
+        <div class="row">
+          <div class="col-md-3">
+            <div class="icon-card text-center bg-primary text-white">
+              <i class="fas fa-user-md fa-3x mb-2"></i>
+              <h3>${stats.doctors}</h3>
+              <p>Total Doctors</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="icon-card text-center bg-success text-white">
+              <i class="fas fa-hospital-user fa-3x mb-2"></i>
+              <h3>${stats.patients}</h3>
+              <p>Total Patients</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="icon-card text-center bg-info text-white">
+              <i class="fas fa-pills fa-3x mb-2"></i>
+              <h3>${stats.pharmacists}</h3>
+              <p>Pharmacists</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="icon-card text-center bg-warning text-white">
+              <i class="fas fa-stethoscope fa-3x mb-2"></i>
+              <h3>${stats.totalConsultations}</h3>
+              <p>Consultations</p>
+            </div>
+          </div>
+        </div>
+      </div>`;
+    }
+    else if(tab==="Feedback"){
+      let html='<div class="content-card bg-gradient-pink"><div class="d-flex align-items-center mb-3"><i class="fas fa-comments fa-2x me-3"></i><h5 class="mb-0">User Feedback</h5></div>';
+      mockData.adminData.feedback.forEach(f=>{
+        const roleIcons = {doctor: "👨‍⚕️", patient: "👤", pharmacist: "💊"};
+        html+=`<div class="d-flex mb-3 p-3 bg-white rounded shadow-sm">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=50&h=50&fit=crop&crop=face" class="rounded-circle me-3" style="width:50px;height:50px;">
+          <div class="flex-grow-1">
+            <div class="d-flex justify-content-between">
+              <div>
+                <strong>${f.from}</strong>
+                <span class="badge bg-secondary ms-2">${roleIcons[f.role]} ${f.role}</span>
+              </div>
+              <small class="text-muted">${f.date}</small>
+            </div>
+            <p class="mb-0 mt-2">${f.message}</p>
+          </div>
+        </div>`;
+      });
+      html+='</div>'; content.innerHTML=html;
+    }
+  }
+}
+
+// ---------------- Analytics Functions ----------------
+function renderDoctorAnalytics(content) {
+  const { consultations, earnings, labels } = mockData.doctorData.analytics;
+  content.innerHTML = `
+    <div class="content-card bg-gradient-orange">
+      <div class="text-center mb-4">
+        <i class="fas fa-chart-line fa-3x mb-3"></i>
+        <h5>Weekly Analytics Dashboard</h5>
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop" class="img-fluid rounded mb-3">
+      </div>
+      <div class="row mb-4">
+        <div class="col-md-6">
+          <div class="icon-card bg-primary text-white text-center">
+            <i class="fas fa-users fa-2x mb-2"></i>
+            <h4>${consultations.reduce((a,b) => a+b, 0)}</h4>
+            <p>Total Consultations</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="icon-card bg-success text-white text-center">
+            <i class="fas fa-rupee-sign fa-2x mb-2"></i>
+            <h4>₹${earnings.reduce((a,b) => a+b, 0).toLocaleString()}</h4>
+            <p>Total Earnings</p>
+          </div>
+        </div>
+      </div>
+      <canvas id="consultationsChart" style="max-height:250px;"></canvas>
+      <canvas id="earningsChart" style="max-height:250px; margin-top: 30px;"></canvas>
+    </div>
+  `;
+  const ctx1 = document.getElementById("consultationsChart").getContext("2d");
+  new Chart(ctx1, {
+    type: "bar",
+    data: { 
+      labels, 
+      datasets: [{ 
+        label: "Daily Consultations", 
+        data: consultations, 
+        backgroundColor: "rgba(43,108,176,0.8)",
+        borderColor: "rgba(43,108,176,1)",
+        borderWidth: 2
+      }] 
+    },
+    options: { 
+      responsive: true, 
+      plugins: {
+        title: {
+          display: true,
+          text: 'Weekly Consultation Statistics'
+        }
+      },
+      scales: { y: { beginAtZero: true } } 
+    }
+  });
+  
+  const ctx2 = document.getElementById("earningsChart").getContext("2d");
+  new Chart(ctx2, {
+    type: "line",
+    data: {
+      labels,
+      datasets: [{
+        label: "Daily Earnings (₹)",
+        data: earnings,
+        fill: true,
+        borderColor: "rgba(56,178,172,1)",
+        backgroundColor: "rgba(56,178,172,0.2)",
+        tension: 0.4,
+        pointBackgroundColor: "rgba(56,178,172,1)",
+        pointBorderColor: "#fff",
+        pointBorderWidth: 2,
+        pointRadius: 5
+      }]
+    },
+    options: { 
+      responsive: true,
+      plugins: {
+        title: {
+          display: true,
+          text: 'Weekly Earnings Trend'
+        }
+      },
+      scales: { y: { beginAtZero: true } } 
+    }
+  });
+}
+
+function renderPharmacistAnalytics(content) {
+  const { labels, medicinesSold, revenue } = mockData.pharmacistData.analytics;
+  content.innerHTML = `
+    <div class="content-card bg-gradient-green">
+      <div class="text-center mb-4">
+        <i class="fas fa-chart-bar fa-3x mb-3"></i>
+        <h5>Weekly Pharmacy Analytics</h5>
+        <img src="https://images.unsplash.com/photo-1576671081837-49000212a370?w=300&h=200&fit=crop" class="img-fluid rounded mb-3">
+      </div>
+      <div class="row mb-4">
+        <div class="col-md-6">
+          <div class="icon-card bg-info text-white text-center">
+            <i class="fas fa-pills fa-2x mb-2"></i>
+            <h4>${medicinesSold.reduce((a,b) => a+b, 0)}</h4>
+            <p>Medicines Sold</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="icon-card bg-warning text-white text-center">
+            <i class="fas fa-rupee-sign fa-2x mb-2"></i>
+            <h4>₹${revenue.reduce((a,b) => a+b, 0).toLocaleString()}</h4>
+            <p>Total Revenue</p>
+          </div>
+        </div>
+      </div>
+      <canvas id="medicinesSoldChart" style="max-height:250px;"></canvas>
+      <canvas id="revenueChart" style="max-height:250px; margin-top: 30px;"></canvas>
+    </div>
+  `;
+  
+  const ctx1 = document.getElementById("medicinesSoldChart").getContext("2d");
+  new Chart(ctx1, {
+    type: "bar",
+    data: {
+      labels,
+      datasets: [{
+        label: "Medicines Sold Daily",
+        data: medicinesSold,
+        backgroundColor: "rgba(255, 159, 64, 0.8)",
+        borderColor: "rgba(255, 159, 64, 1)",
+        borderWidth: 2
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        title: {
+          display: true,
+          text: 'Daily Medicine Sales'
+        }
+      },
+      scales: { y: { beginAtZero: true } }
+    }
+  });
+  
+  const ctx2 = document.getElementById("revenueChart").getContext("2d");
+  new Chart(ctx2, {
+    type: "line",
+    data: {
+      labels,
+      datasets: [{
+        label: "Daily Revenue (₹)",
+        data: revenue,
+        fill: true,
+        borderColor: "rgba(75, 192, 192, 1)",
+        backgroundColor: "rgba(75, 192, 192, 0.2)",
+        tension: 0.4,
+        pointBackgroundColor: "rgba(75, 192, 192, 1)",
+        pointBorderColor: "#fff",
+        pointBorderWidth: 2,
+        pointRadius: 5
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        title: {
+          display: true,
+          text: 'Weekly Revenue Trend'
+        }
+      },
+      scales: { y: { beginAtZero: true } }
+    }
+  });
+}
+
+function renderPatientHealthAnalytics(content) {
+  content.innerHTML = `
+    <div class="content-card bg-gradient-green">
+      <div class="text-center mb-4">
+        <i class="fas fa-heartbeat fa-3x mb-3"></i>
+        <h5>Health Vitals & Trends</h5>
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=300&h=200&fit=crop" class="img-fluid rounded mb-3">
+      </div>
+      <div class="row mb-4">
+        <div class="col-md-3">
+          <div class="icon-card bg-danger text-white text-center">
+            <i class="fas fa-heartbeat fa-2x mb-2"></i>
+            <h5>${Math.floor(Math.random() * 40) + 100}/${Math.floor(Math.random() * 30) + 60}</h5>
+            <p>Blood Pressure</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="icon-card bg-primary text-white text-center">
+            <i class="fas fa-heart fa-2x mb-2"></i>
+            <h5>${Math.floor(Math.random() * 40) + 60}</h5>
+            <p>Heart Rate (BPM)</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="icon-card bg-warning text-white text-center">
+            <i class="fas fa-thermometer-half fa-2x mb-2"></i>
+            <h5>${(36 + Math.random() * 2).toFixed(1)}°C</h5>
+            <p>Temperature</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="icon-card bg-info text-white text-center">
+            <i class="fas fa-lungs fa-2x mb-2"></i>
+            <h5>${Math.floor(Math.random() * 10) + 16}</h5>
+            <p>Respiration Rate</p>
+          </div>
+        </div>
+      </div>
+      <canvas id="vitalsChart" style="max-height:300px;"></canvas>
+    </div>
+  `;
+  
+  const labels = ["Day 1", "Day 2", "Day 3", "Day 4", "Day 5", "Day 6", "Day 7"];
+  const systolicBP = labels.map(() => Math.floor(Math.random() * 40) + 100);
+  const diastolicBP = labels.map(() => Math.floor(Math.random() * 30) + 60);
+  const heartRate = labels.map(() => Math.floor(Math.random() * 40) + 60);
+  const temperature = labels.map(() => (36 + Math.random() * 2).toFixed(1));
+
+  const ctx = document.getElementById("vitalsChart").getContext("2d");
+  new Chart(ctx, {
+    type: "line",
+    data: {
+      labels,
+      datasets: [
+        { 
+          label: "Systolic BP", 
+          data: systolicBP, 
+          borderColor: "rgba(255,99,132,1)", 
+          backgroundColor: "rgba(255,99,132,0.1)",
+          fill: false, 
+          tension: 0.4,
+          pointRadius: 4
+        },
+        { 
+          label: "Diastolic BP", 
+          data: diastolicBP, 
+          borderColor: "rgba(56,178,172,1)", 
+          backgroundColor: "rgba(56,178,172,0.1)",
+          fill: false, 
+          tension: 0.4,
+          pointRadius: 4
+        },
+        { 
+          label: "Heart Rate", 
+          data: heartRate, 
+          borderColor: "rgba(43,108,176,1)", 
+          backgroundColor: "rgba(43,108,176,0.1)",
+          fill: false, 
+          tension: 0.4,
+          pointRadius: 4
+        }
+      ]
+    },
+    options: { 
+      responsive: true,
+      plugins: {
+        title: {
+          display: true,
+          text: 'Weekly Health Vitals Trend'
+        }
+      },
+      scales: { y: { beginAtZero: false } } 
+    }
+  });
+}
+
+// Initialize the application
+renderLoginScreen();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Enhanced Guided Chatbot for Telemedicine Portal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6bc5f8 0%, #d5f6a1 100%);
+    margin: 0; padding: 20px; color: #212529;
+    min-height: 100vh; display: flex; flex-direction: column;
+  }
+  #chatbot-icon {
+    position: fixed; bottom: 20px; right: 20px;
+    width: 60px; height: 60px;
+    background: #d32f2f; color: #fff;
+    border-radius: 50%; font-size: 30px;
+    display: flex; justify-content: center; align-items: center;
+    cursor: pointer; box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    transition: transform 0.2s, background-color 0.2s;
+    z-index: 10000;
+  }
+  #chatbot-icon:hover { background-color: #b71c1c; transform: scale(1.1); }
+  #chatbot-container {
+    position: fixed; bottom: 90px; right: 20px;
+    width: 400px; height: 520px;
+    background: #1f1f1f; border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.7);
+    display: flex; flex-direction: column;
+    overflow: hidden; display:none;
+    z-index: 10000;
+  }
+  #chatbot-header {
+    background: #d32f2f; color: white; padding: 15px 20px;
+    border-radius: 15px 15px 0 0;
+    display: flex; justify-content: space-between; align-items: center;
+    font-weight: 700; font-size: 1.2rem;
+  }
+  #chatbot-close {
+    background: none; border: none; color: white;
+    font-size: 22px; cursor: pointer;
+    font-weight: 700;
+  }
+  #chatbot-messages {
+    flex: 1; padding: 15px;
+    overflow-y: auto; font-size: 14px;
+    display: flex; flex-direction: column;
+    background: #292929;
+  }
+  .message {
+    margin-bottom: 15px; padding: 12px 16px;
+    border-radius: 15px; max-width: 90%;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    line-height: 1.4;
+  }
+  .user {
+    background: #d32f2f; color: white;
+    align-self: flex-end;
+    box-shadow: 0 2px 8px rgba(211,47,47,0.5);
+  }
+  .bot {
+    background: #444; color: white;
+    align-self: flex-start;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  }
+  #chatbot-options {
+    margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; padding: 5px 15px 15px;
+  }
+  .option-btn {
+    background: #38b2ac; color: white; border: none; border-radius: 12px;
+    padding: 10px 20px; cursor: pointer; font-weight: 600; font-size: 14px;
+    transition: background-color 0.3s ease;
+    flex-grow: 1; min-width: 130px;
+    white-space: normal;
+  }
+  .option-btn:hover {
+    background: #2c7a7b;
+  }
+</style>
+</head>
+<body>
+
+<div id="chatbot-icon" title="Open Chatbot">💬</div>
+
+<div id="chatbot-container" aria-label="Guided Chatbot">
+  <div id="chatbot-header">
+    <span>Telemedicine Chatbot</span>
+    <button id="chatbot-close" aria-label="Close chatbot">&times;</button>
+  </div>
+  <div id="chatbot-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+  <div id="chatbot-options"></div>
+</div>
+
+<script>
+  const chatbotIcon = document.getElementById('chatbot-icon');
+  const chatbotContainer = document.getElementById('chatbot-container');
+  const chatbotClose = document.getElementById('chatbot-close');
+  const chatbotMessages = document.getElementById('chatbot-messages');
+  const chatbotOptions = document.getElementById('chatbot-options');
+
+  chatbotIcon.addEventListener('click', () => {
+    chatbotContainer.style.display = 'flex';
+    chatbotIcon.style.display = 'none';
+    startConversation();
+  });
+
+  chatbotClose.addEventListener('click', () => {
+    chatbotContainer.style.display = 'none';
+    chatbotIcon.style.display = 'flex';
+    chatbotMessages.innerHTML = '';
+    chatbotOptions.innerHTML = '';
+  });
+
+  let currentStep = 'main';
+
+  // Expanded data with multiline, detailed answers including usage steps
+  const data = {
+    main: {
+      message: "Welcome! Please choose a topic:",
+      options: [
+        { text: "Appointments", next: "appointments" },
+        { text: "Doctors & Consultations", next: "doctors" },
+        { text: "Prescriptions", next: "prescriptions" },
+        { text: "Reports Upload", next: "reports" },
+        { text: "Pharmacy & Medicines", next: "pharmacy" },
+        { text: "Billing & Payments", next: "billing" },
+        { text: "Mental Health Support", next: "mentalhealth" },
+        { text: "Insurance Info", next: "insurance" },
+        { text: "Reminders & Notifications", next: "reminders" },
+        { text: "Feedback & Support", next: "feedback" },
+        { text: "Contact Us", next: "contact" },
+        { text: "Privacy & Security", next: "privacy" },
+        { text: "Exit", next: "exit" }
+      ]
+    },
+    appointments: {
+      message: "Appointments - What would you like to know?",
+      options: [
+        { text: "How to book an appointment?", next: "reply_book_appointments" },
+        { text: "Can I reschedule my appointment?", next: "reply_reschedule_appointments" },
+        { text: "How do I cancel an appointment?", next: "reply_cancel_appointments" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    doctors: {
+      message: "Doctors & Consultations - Choose your question:",
+      options: [
+        { text: "What specialties are available?", next: "reply_doctor_specialties" },
+        { text: "How to consult with a doctor?", next: "reply_how_consult" },
+        { text: "Are video consultations available?", next: "reply_video_consult" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    prescriptions: {
+      message: "Prescriptions - What help do you need?",
+      options: [
+        { text: "How to view my e-prescriptions?", next: "reply_view_prescriptions" },
+        { text: "Process for prescription refill", next: "reply_refill_prescriptions" },
+        { text: "Request for new prescriptions", next: "reply_new_prescriptions" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    reports: {
+      message: "Reports Upload - Need help?",
+      options: [
+        { text: "How to upload medical reports?", next: "reply_upload_reports" },
+        { text: "Which file types are accepted?", next: "reply_reports_filetypes" },
+        { text: "How to view uploaded reports?", next: "reply_view_reports" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    pharmacy: {
+      message: "Pharmacy & Medicines - Your questions:",
+      options: [
+        { text: "Check medicine availability", next: "reply_inventory" },
+        { text: "How to order medicines?", next: "reply_order_medicines" },
+        { text: "Track my medicine orders", next: "reply_order_status" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    billing: {
+      message: "Billing & Payments FAQ:",
+      options: [
+        { text: "View bills and invoices", next: "reply_view_bills" },
+        { text: "What payment methods are accepted?", next: "reply_payment_methods" },
+        { text: "How to update payment information?", next: "reply_update_payment" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    mentalhealth: {
+      message: "Mental Health Support - What do you want to know?",
+      options: [
+        { text: "Access mental health therapy sessions", next: "reply_therapy_sessions" },
+        { text: "Find mental health resources", next: "reply_mental_resources" },
+        { text: "Crisis support contacts", next: "reply_crisis_support" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    insurance: {
+      message: "Insurance Information:",
+      options: [
+        { text: "What insurance plans are accepted?", next: "reply_insurance_accept" },
+        { text: "How to submit insurance claims?", next: "reply_submit_claims" },
+        { text: "Insurance FAQs", next: "reply_insurance_faqs" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    reminders: {
+      message: "Reminders & Notifications:",
+      options: [
+        { text: "Set appointment reminders", next: "reply_set_reminders" },
+        { text: "Manage notification preferences", next: "reply_manage_notifications" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    feedback: {
+      message: "Feedback & Support options:",
+      options: [
+        { text: "Submit feedback or complaints", next: "reply_submit_feedback" },
+        { text: "Report technical issues", next: "reply_report_issues" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    contact: {
+      message: "Contact information:",
+      options: [
+        { text: "Email support", next: "reply_email_support" },
+        { text: "Phone support", next: "reply_phone_support" },
+        { text: "Office address", next: "reply_office_address" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    privacy: {
+      message: "Privacy & Security information:",
+      options: [
+        { text: "How we protect your data", next: "reply_protect_data" },
+        { text: "Your privacy rights", next: "reply_user_rights" },
+        { text: "Data sharing policies", next: "reply_data_sharing" },
+        { text: "Back to main menu", next: "main" }
+      ]
+    },
+    exit: {
+      message: "Thank you for using the Telemedicine Portal Chatbot! Wishing you good health!",
+      options: []
+    },
+
+    /* Detailed multi-line answers including 'how to use portal' instructions */
+    reply_book_appointments: {
+      message: `To book an appointment:
+1. Login to your dashboard.
+2. Navigate to 'Appointment Scheduling'.
+3. Select your preferred doctor and available time slot.
+4. Confirm your appointment.
+You will receive a confirmation email and notification afterwards.`
+    },
+    reply_reschedule_appointments: {
+      message: `To reschedule an appointment:
+1. Go to 'Appointment Scheduling' tab.
+2. Select the appointment you want to reschedule.
+3. Pick a new date/time.
+4. Confirm changes.
+This updates your schedule instantly.`
+    },
+    reply_cancel_appointments: {
+      message: `To cancel an appointment:
+1. Head to 'Appointment Scheduling' tab.
+2. Choose the appointment for cancellation.
+3. Click 'Cancel Appointment' and confirm.
+You'll receive a cancellation receipt by email.`
+    },
+    reply_doctor_specialties: {
+      message: `Our doctors include:
+- General Medicine
+- Pediatrics
+- Dermatology
+- Psychiatry
+- Cardiology
+You can view detailed bios and consult availability in the 'Doctors' tab.`
+    },
+    reply_how_consult: {
+      message: `Consult a doctor by:
+1. Booking an appointment in the 'Appointment Scheduling' tab.
+2. For video calls, join via the link sent before your appointment.
+3. For in-person visits, visit the clinic at the scheduled time.`
+    },
+    reply_video_consult: {
+      message: `Yes, video consultations are available 24/7.
+Simply book a video appointment and join via provided link on appointment day.`
+    },
+    reply_view_prescriptions: {
+      message: `To view e-Prescriptions:
+Go to the 'e-Prescriptions' tab from your dashboard.
+You can also download PDFs or request refills there.`
+    },
+    reply_refill_prescriptions: {
+      message: `Prescription refill:
+1. Open 'e-Prescriptions'.
+2. Select prescription to refill.
+3. Submit refill request.
+The pharmacy will process and notify you accordingly.`
+    },
+    reply_new_prescriptions: {
+      message: `New prescriptions can be requested during doctor consultations.
+You can also message your doctor through 'Secure Messaging' for new prescriptions.`
+    },
+    reply_upload_reports: {
+      message: `To upload medical reports:
+1. Visit the 'Document Upload' tab.
+2. Click 'Upload Files' and select required documents.
+3. Submit to save them securely linked to your profile.`
+    },
+    reply_reports_filetypes: {
+      message: `Supported file formats for reports:
+- PDF
+- JPEG
+- PNG
+- DOCX
+Max file size per upload is 10MB.`
+    },
+    reply_view_reports: {
+      message: `View your reports anytime via the 'Documents' section in your dashboard.
+You can download or share these securely when needed.`
+    },
+    reply_inventory: {
+      message: `Check medicine availability:
+Go to 'Medicine Inventory' tab and search for your medicines.
+Stock levels and alternatives are displayed clearly.`
+    },
+    reply_order_medicines: {
+      message: `Order medicines:
+1. Browse 'Medicine Inventory'.
+2. Add medicines to your cart.
+3. Place your order and choose delivery or pickup.`
+    },
+    reply_order_status: {
+      message: `Track orders in 'Orders' tab:
+See current status, estimated delivery time,
+and get updates by email or SMS notifications.`
+    },
+    reply_view_bills: {
+      message: `View your bills:
+Navigate to 'Payments' or 'Statistics' tabs
+in your account to download invoices and payment history.`
+    },
+    reply_payment_methods: {
+      message: `We accept:
+- UPI payments
+- Credit/Debit Cards
+- Net Banking
+- Mobile Wallets`
+    },
+    reply_update_payment: {
+      message: `To update payment details:
+Open 'Payment Settings' under your profile and
+edit saved cards or payment info securely.`
+    },
+    reply_therapy_sessions: {
+      message: `Access mental health support:
+Book therapy or counseling sessions from the 'Mental Health Support' tab.
+Confidential and convenient sessions available.`
+    },
+    reply_mental_resources: {
+      message: `Find educational materials for mental wellbeing
+in the 'Mental Health Support' section.`
+    },
+    reply_crisis_support: {
+      message: `If in crisis,
+please contact national helpline 24/7 at 1800-XXX-XXXX.`
+    },
+    reply_insurance_accept: {
+      message: `We accept multiple insurance plans.
+Check 'Insurance' section in your profile for specifics.`
+    },
+    reply_submit_claims: {
+      message: `Submit insurance claims via the 'Insurance' tab.
+Step-by-step guides and help available there.`
+    },
+    reply_insurance_faqs: {
+      message: `Common insurance questions are answered under 'Insurance FAQs'.`
+    },
+    reply_set_reminders: {
+      message: `Set reminders:
+Enable notifications for appointments and medications
+in the 'Reminders & Notifications' section.`
+    },
+    reply_manage_notifications: {
+      message: `You can customize notification settings from your profile
+under 'Notification Preferences'.`
+    },
+    reply_submit_feedback: {
+      message: `We value your feedback.
+Please use 'Feedback' tab to submit suggestions or complaints.`
+    },
+    reply_report_issues: {
+      message: `Report issues through 'Feedback' tab.
+Our team responds promptly.`
+    },
+    reply_email_support: {
+      message: `Email support: support@telemedportal.com.`
+    },
+    reply_phone_support: {
+      message: `Phone support: +91-XXXX-XXXXXX (9am to 6pm IST).`
+    },
+    reply_office_address: {
+      message: `Our office:
+123 Telemed Street,
+Health City, India`
+    },
+    reply_protect_data: {
+      message: `Your data is encrypted and stored securely,
+protected by industry best practices including GDPR compliance.`
+    },
+    reply_user_rights: {
+      message: `You have rights to access, modify, and delete your personal data
+via your account settings.`
+    },
+    reply_data_sharing: {
+      message: `We do not share your data with third parties without your explicit consent.`
+    }
+  };
+
+  function showStep(stepKey) {
+    chatbotMessages.innerHTML = '';
+    chatbotOptions.innerHTML = '';
+    currentStep = stepKey;
+
+    const step = data[stepKey];
+    if (!step) return;
+
+    appendMessage('bot', step.message);
+
+    if (step.options && step.options.length > 0) {
+      for (const opt of step.options) {
+        const btn = document.createElement('button');
+        btn.className = 'option-btn';
+        btn.textContent = opt.text;
+        btn.addEventListener('click', () => {
+          appendMessage('user', opt.text);
+          setTimeout(() => showStep(opt.next), 300);
+        });
+        chatbotOptions.appendChild(btn);
+      }
+    }
+  }
+
+  function appendMessage(sender, text) {
+    const div = document.createElement('div');
+    div.classList.add('message', sender);
+    div.textContent = text;
+    chatbotMessages.appendChild(div);
+    chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+  }
+
+  function startConversation() {
+    showStep('main');
+  }
+</script>
+
+</body>
+</html>
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement(
+      {
+        pageLanguage: 'en',
+        includedLanguages: 'en,hi,kn,ta,te,ml,bn,mr,gu,pa',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      },
+      'google_translate_element'
+    );
+  }
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>
